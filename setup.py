@@ -13,7 +13,7 @@ with open("README.md", "r") as fh:
 install_requires = [
     "django>=2,<5",
     "zenpy>=2.0.11,<3",
-    "django-konst>=2,<3",
+    "django-konst>=2",
 ]
 
 tests_require = [
