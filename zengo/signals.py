@@ -5,7 +5,9 @@ from django.dispatch import Signal
 
 
 # fired any time a ticket is newly created
-ticket_created = Signal(providing_args=["ticket", "context"])
+# providing_args=["ticket", "context"]
+ticket_created = Signal()
 
 # fired upon any change to a ticket beyond its initial creation
-ticket_updated = Signal(providing_args=["ticket", "updates", "context"])
+# providing_args=["ticket", "updates", "context"]
+ticket_updated = Signal()
